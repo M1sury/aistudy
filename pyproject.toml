@@ -1,0 +1,24 @@
+[project]
+name = "aistudy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kimi", email = "xx1021a@163.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.5.2",
+    "numpy==2.4.6",
+]
+
+[project.scripts]
+aistudy = "aistudy:main"
+
+[[tool.uv.index]]
+url = "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple"
+default = true
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
